@@ -1,0 +1,81 @@
+import 'package:flutter/material.dart';
+import 'package:login/login_button.dart';
+import 'package:login/logo.dart';
+import 'package:login/logo_text.dart';
+import 'package:login/password_field.dart';
+import 'package:login/richtext_field.dart';
+import 'package:login/username_field.dart';
+
+void main() {
+  runApp(const MyApp());
+}
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  // This widget is the root of your application.
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Turf Time',
+      theme: ThemeData(
+        colorScheme: ColorScheme.fromSeed(seedColor: const Color.fromARGB(255, 36, 221, 43)),
+      ),
+      home: LoginPage(),
+    );
+  }
+}
+
+class LoginPage extends StatefulWidget {
+  const LoginPage({super.key});
+
+  @override
+  State<LoginPage> createState() => _LoginPageState();
+}
+
+class _LoginPageState extends State<LoginPage> {
+  @override
+  Widget build(BuildContext context) {
+    var theme = Theme.of(context);
+    return Scaffold(
+      appBar: AppBar(),
+
+      body:
+      Column(
+        mainAxisAlignment: MainAxisAlignment.start,
+        children: [
+          Row( mainAxisAlignment:MainAxisAlignment.center,
+           children: [
+            Logo(),],),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(0,10,0,0),
+            child: LogoText(theme: theme),
+          ),
+
+            RichTextField(theme: theme),
+
+            Padding(
+              padding: const EdgeInsets.fromLTRB(50,20,50,8),
+              child: UsernameField(theme: theme),
+            ),
+
+             Padding(
+              padding: const EdgeInsets.fromLTRB(50,20,50,8),
+              child: PasswordField(theme: theme),
+            ),
+
+            Padding(
+              padding: const EdgeInsets.fromLTRB(90,20,90,8),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  LoginButton(theme: theme)
+              
+                ],
+              ),
+            )
+        ],
+      ),
+    );
+  }
+}
