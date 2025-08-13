@@ -3,11 +3,14 @@ import 'package:login/login_button.dart';
 import 'package:login/logo.dart';
 import 'package:login/logo_text.dart';
 import 'package:login/password_field.dart';
+import 'package:login/providers/PasswordModel.dart';
 import 'package:login/richtext_field.dart';
 import 'package:login/username_field.dart';
+import 'package:provider/provider.dart';
 
 void main() {
-  runApp(const MyApp());
+  runApp(ChangeNotifierProvider(create: (context) => PasswordModel(),
+  child: const MyApp()));
 }
 
 class MyApp extends StatelessWidget {

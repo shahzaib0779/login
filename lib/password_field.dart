@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:login/providers/PasswordModel.dart';
+import 'package:provider/provider.dart';
 
 class PasswordField extends StatefulWidget {
   const PasswordField({
@@ -14,25 +16,19 @@ class PasswordField extends StatefulWidget {
 
 class _PasswordFieldState extends State<PasswordField> {
   
-  bool toggleText =true;
-  
-  void togglePassword(){
-
-    setState(() {
-      toggleText = !toggleText;
-    });
-  }
-
    @override
   Widget build(BuildContext context) {
+
+    final toggle = Provider.of<PasswordModel>(context);
+
     return TextField(
-      obscureText: toggleText,
+      obscureText: toggle.isTextObscured,
       style: widget.theme.textTheme.labelLarge?.copyWith(fontFamily: 'Montserrat',color: widget.theme.colorScheme.onSurface,fontWeight:FontWeight.w600) ,
       decoration: InputDecoration(
         prefixIcon: Icon(Icons.lock),
         label: Text("Password", style: widget.theme.textTheme.labelLarge?.copyWith(fontFamily: 'Montserrat',color: widget.theme.colorScheme.onSurface,fontWeight:FontWeight.w600)),
         border: OutlineInputBorder(borderRadius: BorderRadius.circular(8),),
-        suffixIcon: IconButton(onPressed: togglePassword, icon: Icon(toggleText? Icons.visibility_off : Icons.visibility)
+        suffixIcon: IconButton(onPressed: toggle.togglePassword, icon: Icon(toggle.isTextObscured? Icons.visibility_off : Icons.visibility)
         )
 
       ),
