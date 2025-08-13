@@ -4,13 +4,19 @@ import 'package:login/logo.dart';
 import 'package:login/logo_text.dart';
 import 'package:login/password_field.dart';
 import 'package:login/providers/PasswordModel.dart';
+import 'package:login/providers/ThemeProvider.dart';
 import 'package:login/richtext_field.dart';
 import 'package:login/username_field.dart';
 import 'package:provider/provider.dart';
 
 void main() {
-  runApp(ChangeNotifierProvider(create: (context) => PasswordModel(),
-  child: const MyApp()));
+  runApp(MultiProvider(
+    providers: [
+      ChangeNotifierProvider(create: (context) => ThemeProvider()),
+      ChangeNotifierProvider(create: (context) => PasswordModel()),
+    ],
+    child: const MyApp()),
+  );
 }
 
 class MyApp extends StatelessWidget {
@@ -19,11 +25,13 @@ class MyApp extends StatelessWidget {
   // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
+   final themeProvider = Provider.of<ThemeProvider>(context);
     return MaterialApp(
       title: 'Turf Time',
-      theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: const Color.fromARGB(255, 36, 221, 43)),
-      ),
+      theme: themeProvider.currentTheme,
+      // theme: ThemeData(
+      //   colorScheme: ColorScheme.fromSeed(seedColor: const Color.fromARGB(255, 36, 221, 43)),
+      // ),
       home: LoginPage(),
     );
   }
@@ -40,8 +48,25 @@ class _LoginPageState extends State<LoginPage> {
   @override
   Widget build(BuildContext context) {
     var theme = Theme.of(context);
+    final themeProvider = Provider.of<ThemeProvider>(context);
     return Scaffold(
-      appBar: AppBar(),
+      appBar: AppBar(
+        actions: [
+          Padding(
+            padding: const EdgeInsets.all(8.0),
+            child: IconButton(
+              icon: Icon(
+                themeProvider.isDarkMode
+                    ? Icons.light_mode
+                    : Icons.dark_mode,
+              ),
+              onPressed: () {
+                themeProvider.toggleTheme();
+              },
+            ),
+          ),
+        ],
+      ),
 
       body:
       Column(
