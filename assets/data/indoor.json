@@ -1,0 +1,60 @@
+[
+  {
+    "name": "The Pavilion",
+    "location": "Johar Town, Lahore",
+    "phone": "+92-324-7090830",
+    "price": "1500",
+    "description": "Largest indoor cricket & football setups in Engineers Town, Lahore.This indoor cricket turf is designed with high-quality synthetic flooring, durable net boundaries, and bright LED floodlights that make evening matches more enjoyable. The clean environment and proper ventilation provide comfort for both players and spectators.",
+    "poster_image": "https://thumbs.dreamstime.com/b/indoor-cricket-stadium-newly-opened-indoor-stadium-night-time-160852405.jpg",
+    "images": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-o4IJBg8snmdZhuQBUNgE5dNXY6xEQw6fna3FF3UifHhVT8G_n6pZWZpcGJtX6q2eOJ4&usqp=CAU",
+      "https://5.imimg.com/data5/SELLER/Default/2024/7/439031664/HM/CV/ZU/3103550/indoor-cricket-stadium.jpeg",
+      "https://media.istockphoto.com/id/998865276/photo/cricket-practice-nets-and-stumps.jpg?s=612x612&w=0&k=20&c=P7dwdK0hY5yWevIv7GeAwQd92s0iWDegHAvMoDzZ77Y=",
+      "https://cdn.khansays.com/media/maxresdefault-7-jpg.webp"
+
+    ]
+  },
+  {
+    "name": "Futsal Range",
+    "location": "PIA Road, Lahore",
+    "phone": "0331-3333011",
+    "price": "2000",
+    "description": "High-quality indoor cricket, futsal, padel courts at multiple Lahore locations. Spacious and neatly organized, this indoor cricket ground caters to university students, local clubs, and casual players. With affordable booking options and reliable staff support, it ensures every game is smooth, fair, and enjoyable.",
+    "poster_image": "https://thumbs.dreamstime.com/b/indoor-cricket-stadium-newly-opened-indoor-stadium-night-time-160852405.jpg",
+    "images": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-o4IJBg8snmdZhuQBUNgE5dNXY6xEQw6fna3FF3UifHhVT8G_n6pZWZpcGJtX6q2eOJ4&usqp=CAU",
+      "https://5.imimg.com/data5/SELLER/Default/2024/7/439031664/HM/CV/ZU/3103550/indoor-cricket-stadium.jpeg",
+      "https://media.istockphoto.com/id/998865276/photo/cricket-practice-nets-and-stumps.jpg?s=612x612&w=0&k=20&c=P7dwdK0hY5yWevIv7GeAwQd92s0iWDegHAvMoDzZ77Y=",
+      "https://cdn.khansays.com/media/maxresdefault-7-jpg.webp"
+    ]
+  },
+  {
+    "name": "Royal Arena",
+    "location": "Faisal Town, Lahore",
+    "phone": "0320-4591848",
+    "price": "2200",
+    "description": "Lahore’s biggest indoor sports ground, open 24 hours. An affordable yet well-equipped indoor cricket facility that focuses on providing a safe and engaging environment. The ground is equipped with proper seating, well-marked boundaries, and quick booking options for individuals and teams.",
+    "poster_image": "https://thumbs.dreamstime.com/b/indoor-cricket-stadium-newly-opened-indoor-stadium-night-time-160852405.jpg",
+    "images": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-o4IJBg8snmdZhuQBUNgE5dNXY6xEQw6fna3FF3UifHhVT8G_n6pZWZpcGJtX6q2eOJ4&usqp=CAU",
+      "https://5.imimg.com/data5/SELLER/Default/2024/7/439031664/HM/CV/ZU/3103550/indoor-cricket-stadium.jpeg",
+      "https://media.istockphoto.com/id/998865276/photo/cricket-practice-nets-and-stumps.jpg?s=612x612&w=0&k=20&c=P7dwdK0hY5yWevIv7GeAwQd92s0iWDegHAvMoDzZ77Y=",
+      "https://cdn.khansays.com/media/maxresdefault-7-jpg.webp"
+    ]
+  },
+  {
+    "name": "360 Sports Arena",
+    "location": "Jallo Park, Lahore",
+    "phone": "0310-8888249",
+    "price": "1800",
+    "description": "State-of-the-art indoor courts for cricket, futsal, padel. This indoor arena offers a balanced combination of professional-grade turf, ample space, and a friendly atmosphere. Designed to host both practice sessions and competitive matches, it is a favorite choice among daily cricket enthusiasts.",
+    "poster_image": "https://thumbs.dreamstime.com/b/indoor-cricket-stadium-newly-opened-indoor-stadium-night-time-160852405.jpg",
+    "images": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-o4IJBg8snmdZhuQBUNgE5dNXY6xEQw6fna3FF3UifHhVT8G_n6pZWZpcGJtX6q2eOJ4&usqp=CAU",
+      "https://5.imimg.com/data5/SELLER/Default/2024/7/439031664/HM/CV/ZU/3103550/indoor-cricket-stadium.jpeg",
+      "https://media.istockphoto.com/id/998865276/photo/cricket-practice-nets-and-stumps.jpg?s=612x612&w=0&k=20&c=P7dwdK0hY5yWevIv7GeAwQd92s0iWDegHAvMoDzZ77Y=",
+      "https://cdn.khansays.com/media/maxresdefault-7-jpg.webp"
+
+    ]
+  }
+]

@@ -24,7 +24,7 @@ ThemeData get currentTheme {
         )
         : ThemeData.light().copyWith(
             colorScheme: const ColorScheme.light(
-              primary: Color(0xFF006400), // dark green
+              primary: Color.fromARGB(255, 14, 116, 14), // dark green
               secondary: Color(0xFF00FF00),
             ),
           );

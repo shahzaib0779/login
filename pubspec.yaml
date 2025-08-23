@@ -29,6 +29,7 @@ environment:
 # versions available, run `flutter pub outdated`.
 dependencies:
   cupertino_icons: ^1.0.8
+  confetti: ^0.7.0
   flutter:
     sdk: flutter
   provider: ^6.1.5
@@ -51,6 +52,11 @@ flutter:
   uses-material-design: true
   assets:
     - assets/images/Cricket_Logo.png
+    - assets/data/indoor.json
+    - assets/images/credit.png
+    - assets/images/easypaisa.jpeg
+    - assets/images/Jazzcash.png
+    - assets/images/visa.png
 
   # To add assets to your application, add an assets section, like this:
   # assets:

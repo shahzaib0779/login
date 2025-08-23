@@ -1,12 +1,16 @@
 import 'package:flutter/material.dart';
-import 'package:login/login_button.dart';
-import 'package:login/logo.dart';
-import 'package:login/logo_text.dart';
-import 'package:login/password_field.dart';
+import 'package:login/extract_Widgets/facebook_login.dart';
+import 'package:login/extract_Widgets/login_button.dart';
+import 'package:login/extract_Widgets/logo.dart';
+import 'package:login/extract_Widgets/logo_text.dart';
+import 'package:login/extract_Widgets/password_field.dart';
+import 'package:login/providers/Indoor_Details.dart';
 import 'package:login/providers/PasswordModel.dart';
 import 'package:login/providers/ThemeProvider.dart';
-import 'package:login/richtext_field.dart';
-import 'package:login/username_field.dart';
+import 'package:login/extract_Widgets/richtext_field.dart';
+import 'package:login/extract_Widgets/username_field.dart';
+import 'package:login/providers/payment_provider.dart';
+import 'package:login/providers/slot_provider.dart';
 import 'package:provider/provider.dart';
 
 void main() {
@@ -14,6 +18,10 @@ void main() {
     providers: [
       ChangeNotifierProvider(create: (context) => ThemeProvider()),
       ChangeNotifierProvider(create: (context) => PasswordModel()),
+      ChangeNotifierProvider(create: (context) => IndoorDetails()),
+      ChangeNotifierProvider(create: (context) => PaymentProvider()),
+      ChangeNotifierProvider(create: (context) => SlotProvider()),
+
     ],
     child: const MyApp()),
   );
@@ -28,10 +36,7 @@ class MyApp extends StatelessWidget {
    final themeProvider = Provider.of<ThemeProvider>(context);
     return MaterialApp(
       title: 'Turf Time',
-      theme: themeProvider.currentTheme,
-      // theme: ThemeData(
-      //   colorScheme: ColorScheme.fromSeed(seedColor: const Color.fromARGB(255, 36, 221, 43)),
-      // ),
+      theme: themeProvider.currentTheme.copyWith(dividerColor: Colors.transparent),
       home: LoginPage(),
     );
   }
@@ -102,6 +107,21 @@ class _LoginPageState extends State<LoginPage> {
                   LoginButton(theme: theme)
               
                 ],
+              ),
+            ),
+            Padding(
+              padding: const EdgeInsets.only(top: 10,bottom: 10),
+              child: Text("OR",style:theme.textTheme.labelLarge?.copyWith(fontFamily: 'Montserrat',color: theme.colorScheme.onSurface,fontWeight:FontWeight.w600),),
+            ),
+
+            Padding(
+              padding: const EdgeInsets.fromLTRB(90,0,90,8),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  FacebookLogin(theme: theme),
+                ],
+              
               ),
             )
         ],
