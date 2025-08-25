@@ -35,6 +35,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
    final themeProvider = Provider.of<ThemeProvider>(context);
     return MaterialApp(
+      debugShowCheckedModeBanner: false,
       title: 'Turf Time',
       theme: themeProvider.currentTheme.copyWith(dividerColor: Colors.transparent),
       home: LoginPage(),
@@ -55,7 +56,7 @@ class _LoginPageState extends State<LoginPage> {
     var theme = Theme.of(context);
     final themeProvider = Provider.of<ThemeProvider>(context);
     return Scaffold(
-      //appBar: AppBar(),
+
       body:
       Column(
         mainAxisAlignment: MainAxisAlignment.start,
